@@ -2,5 +2,5 @@
 int main()
 {
 
-    printf("Hi Geetha\n");
+    printf("Hi Pradeep\n");
 }
